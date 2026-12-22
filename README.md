@@ -29,6 +29,7 @@
 | :--- | :--- | :--- |
 | [**dijkstra_sfml**](https://github.com/loo-ee/dijkstra_sfml) | `C++` `Raylib` `Jolt Physics` | 3D planetary rover terrain navigation & simulation powered by Dijkstra's algorithm with physical cost functions. |
 | [**File-System-Simulator**](https://github.com/loo-ee/File-System-Simulator) | `C++` `Systems` | Custom file system simulator built in C++. |
+| [**Pomodory**](https://pomodory.online) | `TypeScript` `Supabase` `PostgreSQL` | 2D pixel-art Pomodoro timer & social fish tank app (live site). |
 | [**Portfolio & Blog**](https://portfolio-blog-three-sooty.vercel.app/) | `TypeScript` `Vercel` | Personal portfolio and technical blog (live site). |
 
 ---
