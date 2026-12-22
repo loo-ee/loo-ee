@@ -28,11 +28,8 @@
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
 | [**dijkstra_sfml**](https://github.com/loo-ee/dijkstra_sfml) | `C++` `Raylib` `Jolt Physics` | 3D planetary rover terrain navigation & simulation powered by Dijkstra's algorithm with physical cost functions. |
-| [**pomodory**](https://github.com/loo-ee/pomodory) | `TypeScript` `Supabase` `PostgreSQL` | 2D pixel-art Pomodoro timer & social fish tank app with RLS policies and server-side RPC functions. |
-| [**trend-ranker**](https://github.com/loo-ee/trend-ranker) | `Next.js` `TypeScript` `Supabase` | Multi-source tech trend discovery & ranking platform ingesting GitHub, Hacker News, and RSS feeds. |
-| [**sea-brain**](https://github.com/loo-ee/sea-brain) | `Kotlin` `Room FTS5` `RAG` | Offline-first Android knowledge graph & AI RAG app with hybrid BM25 + vector search. |
-| [**portfolio-blog**](https://github.com/loo-ee/portfolio-blog) | `TypeScript` `Vercel` | Personal portfolio & technical blog — [Live Site](https://portfolio-blog-three-sooty.vercel.app/). |
-| [**relang-c**](https://github.com/loo-ee/relang-c) | `C` `VM` | Bytecode virtual machine and chunk-based runtime inspired by *Crafting Interpreters*. |
+| [**File-System-Simulator**](https://github.com/loo-ee/File-System-Simulator) | `C++` `Systems` | Custom file system simulator built in C++. |
+| [**Portfolio & Blog**](https://portfolio-blog-three-sooty.vercel.app/) | `TypeScript` `Vercel` | Personal portfolio and technical blog (live site). |
 
 ---
 
